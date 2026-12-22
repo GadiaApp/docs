@@ -3,8 +3,8 @@ import { source } from '@/lib/source';
 import { notFound } from 'next/navigation';
 import { readFileSync } from 'node:fs';
 
-const font = readFileSync('./app/docs-og/[...slug]/JetBrainsMono-Regular.ttf');
-const fontBold = readFileSync('./app/docs-og/[...slug]/JetBrainsMono-Bold.ttf');
+const font = readFileSync('./src/app/docs-og/[...slug]/JetBrainsMono-Regular.ttf');
+const fontBold = readFileSync('./src/app/docs-og/[...slug]/JetBrainsMono-Bold.ttf');
 
 export async function GET(
   _req: Request,
